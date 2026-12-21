@@ -1,0 +1,10 @@
+# Files that can run code on a developer's machine or in CI (supply-chain protection).
+# Once branch protection requires code-owner review, changes here need an approval.
+/.claude/ @jurapascal
+/.gemini/ @jurapascal
+/.cursor/ @jurapascal
+/.vscode/ @jurapascal
+/.github/ @jurapascal
+/.mcp.json @jurapascal
+/CLAUDE.md @jurapascal
+/AGENTS.md @jurapascal
