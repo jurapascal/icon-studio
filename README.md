@@ -1,9 +1,19 @@
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0EA5E9,100:14161A&height=210&section=header&text=Icon%20Studio&fontSize=48&fontAlignY=38&fontColor=ffffff&desc=App%20icons%20in%20the%20browser&descAlignY=60&descSize=16&animation=fadeIn" alt="Icon Studio" width="100%"/>
+</p>
+
 # Icon Studio
+
+> Custom app icons for iOS, Android, macOS, Windows and the web, previewed on a real-looking home screen.
+
+🌐 **Live:** https://alba-rosa.cz/icon-studio/  
+📂 **Collection:** Alba-rosa.cz  
+👤 **Author:** [@jurapascal](https://github.com/jurapascal)
+
+---
 
 Generate custom app icons for **iOS, Android, macOS, Windows and the web**, preview them on a realistic home screen and download them as a ZIP.
 One self-contained `index.html` — no build step, no server, no tracking. Uploaded images never leave your browser.
-
-**Live:** https://alba-rosa.cz/icon-studio/
 
 ## Features
 
